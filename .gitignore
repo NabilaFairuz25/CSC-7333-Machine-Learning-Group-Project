@@ -1,0 +1,7 @@
+# local environment
+.venv/
+
+# generated combinatorial-complex builds (regenerate with cc/build_cc.py)
+# Committing the data for now so others can view, if ran again, should ignore
+# data/cc/
+__pycache__/
