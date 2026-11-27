@@ -6,7 +6,8 @@
     "file": 808239,
     "review": 87487,
     "comment": 30550,
-    "person": 38252
+    "person": 38252,
+    "agent": 6
   },
   "relations": {
     "pr_repo": 87487,
@@ -22,6 +23,7 @@
     "comment_author": 30550,
     "pr_review_reviewer_file": 19498,
     "pr_actor_event": 1142614,
-    "pr_issue_unverified": 26113
+    "pr_issue_unverified": 26113,
+    "pr_agent": 87487
   }
 }
