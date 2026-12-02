@@ -1,0 +1,11 @@
+torch
+torch_geometric
+lightgbm
+scikit-learn
+scipy
+numpy>=2
+pandas
+pyarrow
+toponetx
+psutil
+# then: pip install topomodelx --no-deps
