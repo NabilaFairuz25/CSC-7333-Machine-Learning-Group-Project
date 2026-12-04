@@ -1,0 +1,4 @@
+# Full-size complexes (all 87k PRs, ~300 MB) are rebuilt locally in about a minute:
+#   python cc/build_cc_entity.py --max-prs all --a1 none
+# Don't commit them: they are too large for the repo and fully reproducible.
+*_prs-all_*/
